@@ -9,7 +9,7 @@ Java Developer with **3+ years of experience** in developing backend application
 - 💼 3+ Years of Professional Experience.
 - 🎯 Interested in: Java Developer | Java Backend Developer | Java Full Stack Developer | Software Engineer.
 - 📍 Tiruchirappalli, Tamil Nadu, India.
-- 📫 Email: **udhayakumarr@work@gmail.com**
+- 📫 Email: **udhayakumarrwork@gmail.com**
 
 ---
 
@@ -101,7 +101,7 @@ Enterprise centralized authentication platform designed to provide secure identi
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/udhayakumar-r-97589a1b8/)
 
-[![Gmail](https://img.shields.io/badge/Gmail-Contact-D14836?style=flat&logo=gmail&logoColor=white)](mailto:udhayakumarravichandran@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-Contact-D14836?style=flat&logo=gmail&logoColor=white)](mailto:udhayakumarrwork@gmail.com)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github)](https://github.com/Udhayakumar0503)
 

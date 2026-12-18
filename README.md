@@ -9,7 +9,7 @@ Java Developer with **3+ years of experience** in developing backend application
 - 💼 3+ Years of Professional Experience.
 - 🎯 Interested in: Java Developer | Java Backend Developer | Java Full Stack Developer | Software Engineer.
 - 📍 Tiruchirappalli, Tamil Nadu, India.
-- 📫 Email: **udhayakumarravichandran@gmail.com**
+- 📫 Email: **udhayakumarr@work@gmail.com**
 
 ---
 
@@ -88,34 +88,6 @@ Enterprise centralized authentication platform designed to provide secure identi
 
 **Tech Stack:** Java 21, Spring Boot, Spring Security, OAuth 2.0, JWT, MySQL, Spring Data JPA, Maven.
 
-#### 💰 Pawn Shop Finance Management System
-
-Microservices-based application designed to manage pawn shop business operations, customer information, and authentication.
-
-- Developed an independent Authentication Service and Customer Management Service.
-- Implemented administrator registration and login using JWT authentication.
-- Developed REST APIs for customer registration and management.
-- Implemented service discovery using Netflix Eureka.
-- Configured API Gateway for centralized request routing.
-- Integrated Spring Security and MySQL for backend security and persistence.
-
-**Tech Stack:** Java 21, Spring Boot, Microservices, Spring Security, JWT, Eureka, API Gateway, MySQL, React, TypeScript.
-
-🔗 [Source Code – Pawn Shop Finance Management](https://github.com/Udhayakumar0503/PawnShop-Finance-Management)
-
-#### 🧪 Automated Testing Project
-
-Automation and API testing project focused on validating web application functionality and backend API endpoints.
-
-- Created automated test cases for application workflows.
-- Performed API validation using Postman.
-- Worked with Selenium and JUnit for test automation.
-
-**Tech Stack:** Selenium, Java, JUnit, Postman.
-
-🔗 [Source Code – Test Project](https://github.com/Udhayakumar0503/TestProject)
-
----
 
 ### 📊 GitHub Statistics
 
